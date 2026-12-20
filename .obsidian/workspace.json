@@ -24,17 +24,27 @@
             }
           },
           {
-            "id": "4cd3bb3fddd81b72",
+            "id": "97b93002a8b05ebe",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/frontend/react/11-strictmode-websocket-epipe.md",
+                "file": "docs/windows/1.1-wsl.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "11-strictmode-websocket-epipe"
+              "title": "1.1-wsl"
+            }
+          },
+          {
+            "id": "c8cf8a7102d7bf90",
+            "type": "leaf",
+            "state": {
+              "type": "swar8080/AVAILABLE_PLUGIN_UPDATES",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Plugin Updates"
             }
           }
         ],
@@ -223,23 +233,36 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "4cd3bb3fddd81b72",
+  "active": "97b93002a8b05ebe",
   "lastOpenFiles": [
+    "docs/windows/images/wsl/wsl-login.png",
+    "docs/windows/images/wsl/wsl-list-local.png",
+    "docs/windows/images/wsl/wsl-install.png",
+    "docs/windows/images/wsl/wsl-list.png",
+    "docs/windows/images/wsl",
+    "docs/windows/1-windows安装WSL.md",
+    "docs/windows/1.1-wsl.md",
     "docs/HomePage.md",
-    "docs/frontend/react/11-strictmode-websocket-epipe.md",
     ".github/skills/technology_writer/technology-writer.md",
     ".github/skills/technology_writer",
     ".git/logs/refs/remotes/gitee/master",
     ".git/logs/refs/remotes/origin/master",
     ".github/skills",
     ".github/hook",
-    ".github/clients",
     ".github/copilot-instructions.md",
-    ".git/refs/remotes/gitee/master",
+    ".github/clients",
     ".git/refs/remotes/origin/master",
-    ".git/logs/refs/remotes/origin",
+    ".git/refs/remotes/gitee/master",
     ".git/logs/refs/remotes/gitee",
     ".agents/skills/google-cloud-documentation/SKILL.md",
+    "docs/question/self recommendation letter-v2.md",
+    "docs/question/project-description_en.md",
+    "docs/question/project-description.md",
+    "docs/question/letter-short.md",
+    "docs/question/英文介绍.md",
+    "docs/linux/kvm/25-config-kvm-filesystem-without-boot.md",
+    "docs/linux/kvm/KVM-Manager-Implementation-Plan.md",
+    "docs/frontend/react/11-strictmode-websocket-epipe.md",
     "docs/linux/command/new_style/5-btop.md",
     "docs/linux/command/new_style/6-fzf.md",
     "docs/linux/command/new_style/4-starship.md",
@@ -247,20 +270,10 @@
     "docs/linux/command/new_style/2-eza.md",
     "docs/linux/command/new_style/1-bat.md",
     "docs/production_issue/5-issue-caused-by-incompatible-dependency.md",
-    "docs/question/self recommendation letter-v2.md",
-    "docs/question/letter-short.md",
-    "docs/question/英文介绍.md",
     "docs/question/self recommendation letter.md",
-    "docs/question/project-description.md",
     "docs/linux/ubuntu/2-install-k8s.md",
     "docs/devOps/kubenates/1-k8s-install-ubuntu.md",
     "docs/linux/proxy/sing-box/1-sing-box-config.md",
-    "docs/linux/kvm/25-config-kvm-filesystem-without-boot.md",
-    "docs/linux/kvm/KVM-Manager-Implementation-Plan.md",
-    "docs/question/template.md",
-    "docs/question/recommendation.md",
-    "docs/question/project-description_en.md",
-    "docs/production_issue/4-issue-caused-by-tcpbuffer.md",
     "docs/production_issue/images/netstat.png",
     "docs/Excalidraw/music_backend.canvas",
     "docs/devOps/docker/docker.canvas",
